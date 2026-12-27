@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" fill="none">
+  <title>Infraestructura personal de IA</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#534234"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#592b0c"/><stop offset="1" stop-color="#121110"/></radialGradient>
+  </defs>
+  <rect width="760" height="430" fill="url(#glow)"/>
+  <rect width="760" height="430" fill="url(#grid)"/>
+  <g stroke="#ff8126" stroke-width="3">
+    <path d="M380 107v39H198v41m182-41h182v41M198 260v61M562 260v61"/>
+    <g fill="#ff8126"><circle cx="380" cy="146" r="6"/><circle cx="198" cy="290" r="5"/><circle cx="562" cy="290" r="5"/></g>
+  </g>
+  <g fill="#201c18" stroke="#996039" stroke-width="2">
+    <rect x="216" y="40" width="328" height="67" rx="14"/>
+    <rect x="56" y="187" width="284" height="73" rx="14"/>
+    <rect x="420" y="187" width="284" height="73" rx="14"/>
+    <rect x="56" y="321" width="284" height="64" rx="14"/>
+    <rect x="420" y="321" width="284" height="64" rx="14"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="26" fill="#f4f2ee">
+    <text x="380" y="82">Escritorio y móvil</text>
+    <g fill="#ff9e4f" font-size="32"><text x="198" y="234">T3 Code</text><text x="562" y="234">Hermes</text></g>
+    <text x="198" y="362">Código y Git</text><text x="562" y="362">Estado y avisos</text>
+  </g>
+</svg>
