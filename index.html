@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pablo Tomé — Desarrollador Full Stack</title>
     <meta name="description"
-        content="Portfolio de Pablo Tomé, desarrollador Full Stack en Oviedo. Aplicaciones web con Java, PHP, Node.js y JavaScript, PostgreSQL, MongoDB, Docker y análisis de datos en Python.">
+        content="Estudio 2.º de DAW en Oviedo. Desarrollo aplicaciones web, trabajo con bases de datos y automatizo tareas en mi servidor. Busco prácticas o un puesto junior en Oviedo o en remoto.">
     <meta name="author" content="Pablo Tomé">
     <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#F4F2EE" media="(prefers-color-scheme: light)">
@@ -20,7 +20,7 @@
     <script type="module" src="js/main.js"></script>
     <meta property="og:title" content="Pablo Tomé | Desarrollador Full Stack">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="Desarrollador Full Stack | Java, PHP, Node.js, JavaScript, PostgreSQL">
+    <meta property="og:description" content="Pablo Tomé · 2.º DAW · Backend, datos y automatización · Oviedo o remoto">
     <meta property="og:url" content="https://pablotome8.github.io/">
     <meta property="og:image" content="https://pablotome8.github.io/images/og-card.png">
     <meta property="og:image:type" content="image/png">
@@ -78,9 +78,9 @@
                     <h1>Pablo Tomé</h1>
                     <p class="hero-role">Desarrollador Full Stack · Backend y Datos</p>
                     <p class="hero-lead">
-                        Estudiante de 2.º de <strong>Desarrollo de Aplicaciones Web (DAW)</strong> en Oviedo. Diseño
-                        aplicaciones web orientadas a producto, bases de datos robustas y pipelines de datos listos
-                        para producción. Disponible para prácticas y puestos junior en Oviedo o remoto.
+                        Estudio 2.º de <strong>Desarrollo de Aplicaciones Web (DAW)</strong> en Oviedo.
+                        Desarrollo aplicaciones con Java, PHP y JavaScript y trabajo con bases de datos relacionales.
+                        Busco prácticas o un puesto junior en Oviedo o en remoto.
                     </p>
                     <div class="hero-actions">
                         <a href="#projects" class="btn-primary">Ver proyectos</a>
@@ -103,7 +103,7 @@
                             <dd>Backend, Web y Datos</dd>
                         </div>
                         <div class="dossier-row">
-                            <dt>Stack núcleo</dt>
+                            <dt>Tecnologías principales</dt>
                             <dd>Java · PHP · Node.js · PostgreSQL · Python</dd>
                         </div>
                     </dl>
@@ -116,14 +116,13 @@
                 <div class="about-text">
                     <h2>Sobre mí</h2>
                     <p>
-                        Me formo en ingeniería web con foco en código mantenible: arquitectura limpia en backend,
-                        interfaces semánticas accesibles (WCAG 2.1 AA) y modelado de datos sólido tanto relacional
-                        como documental.
+                        Me interesa qué ocurre desde que alguien confirma una venta hasta que cambia el inventario.
+                        En mi proyecto de floristería usé transacciones de MySQL para que ambas operaciones
+                        se completen juntas o se deshagan si algo falla.
                     </p>
                     <p>
-                        Trabajo cada proyecto desde la infraestructura reproducible en contenedores hasta la validación
-                        automática de APIs y pipelines de integración continua, cuidando rendimiento, seguridad y
-                        claridad técnica.
+                        Fuera del aula mantengo un servidor privado para trabajar desde el ordenador y el móvil.
+                        Allí automatizo avisos, superviso servicios y pruebo cómo recuperar archivos de copias cifradas.
                     </p>
                 </div>
 
@@ -259,31 +258,41 @@
                 <div class="projects-grid">
                     <article class="project-card featured-project">
                         <div class="project-media project-media--light">
-                            <img src="images/logoFloristeria.svg" alt="Identidad de Floristería Labajo" width="1200"
+                            <img src="images/logoFloristeria.svg" alt="Identidad de Floristería La Bajo" width="1200"
                                 height="400" loading="lazy">
                         </div>
                         <div class="project-info">
-                            <span class="project-badge">Proyecto Real</span>
-                            <h3>Floristería Labajo — Web y Gestión</h3>
+                            <span class="project-badge">Proyecto intermodular DAW</span>
+                            <h3>Floristería La Bajo — Web y gestión comercial</h3>
                             <p>
-                                Plataforma integral para la gestión interna y venta online de Floristería Labajo:
-                                catálogo para clientes conectado con control de pedidos, stock de flor fresca y
-                                logística de entregas.
+                                Catálogo web para clientes y aplicación de consola en Java para gestionar productos,
+                                clientes y ventas en la tienda.
                             </p>
                             <p class="project-technical-details">
-                                Persistencia relacional y reglas de negocio conectadas mediante JDBC y SQL, con
-                                verificación automatizada en cada commit.
+                                La aplicación separa la interfaz, las reglas de negocio y el acceso a MySQL mediante JDBC.
+                                GitHub Actions publica el catálogo estático en Pages.
                             </p>
                             <ul class="project-tags">
                                 <li>Java</li>
                                 <li>JDBC</li>
-                                <li>SQL</li>
+                                <li>MySQL</li>
+                                <li>Maven</li>
                                 <li>GitHub Actions</li>
                             </ul>
                             <div class="project-links">
+                                <a href="https://pablotome8.github.io/FloristeriaLaBajo/" target="_blank"
+                                    rel="noopener noreferrer" class="project-link"
+                                    aria-label="Ver catálogo web de Floristería La Bajo (abre en nueva pestaña)">
+                                    Ver catálogo web
+                                    <svg class="icon-arrow" viewBox="0 0 16 16" width="15" height="15"
+                                        fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                        <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" />
+                                    </svg>
+                                </a>
                                 <a href="https://github.com/pablotome8/FloristeriaLaBajo" target="_blank"
                                     rel="noopener noreferrer" class="project-link"
-                                    aria-label="Ver repositorio de Floristería Labajo en GitHub (abre en nueva pestaña)">
+                                    aria-label="Ver repositorio de Floristería La Bajo en GitHub (abre en nueva pestaña)">
                                     Ver repositorio
                                     <svg class="icon-arrow" viewBox="0 0 16 16" width="15" height="15"
                                         fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
@@ -303,10 +312,10 @@
                         <div class="project-info">
                             <span class="project-badge">Infraestructura</span>
                             <h3>Infraestructura personal de IA</h3>
-                            <p>Cómo trabajo con varios asistentes desde el ordenador y el móvil, con un servidor
-                                privado para los proyectos, las alertas y las copias cifradas.</p>
-                            <p class="project-technical-details">Guía de montaje paso a paso, desde el primer relevo
-                                entre agentes hasta la recuperación de un archivo.</p>
+                            <p>Mantengo un servidor Debian para retomar proyectos con distintos asistentes
+                                y recibir avisos en el móvil.</p>
+                            <p class="project-technical-details">Explico por qué las alertas funcionan incluso si Hermes falla y cómo comprobar
+                                que un archivo restaurado coincide con el original.</p>
                             <ul class="project-tags">
                                 <li>Debian</li><li>T3 Code</li><li>Hermes</li><li>Docker</li><li>Restic</li>
                             </ul>
@@ -364,7 +373,7 @@
                         </div>
                     </article>
 
-                    <article class="project-card">
+                    <article class="project-card" id="horrorlibrary">
                         <div class="project-media project-media--video">
                             <video class="project-video" controls muted loop playsinline preload="none"
                                 poster="images/horror-demo-poster.webp" width="720" height="574"
