@@ -269,14 +269,16 @@
                                 clientes y ventas en la tienda.
                             </p>
                             <p class="project-technical-details">
-                                La aplicación separa la interfaz, las reglas de negocio y el acceso a MySQL mediante JDBC.
-                                GitHub Actions publica el catálogo estático en Pages.
+                                MySQL registra la venta y actualiza el stock en una sola transacción.
+                                GitHub Actions ejecuta 14 pruebas con JUnit 5. Dos de ellas verifican
+                                el rollback ante un fallo y el control de ventas simultáneas de la última unidad.
                             </p>
                             <ul class="project-tags">
                                 <li>Java</li>
                                 <li>JDBC</li>
                                 <li>MySQL</li>
                                 <li>Maven</li>
+                                <li>JUnit 5</li>
                                 <li>GitHub Actions</li>
                             </ul>
                             <div class="project-links">
@@ -294,6 +296,16 @@
                                     rel="noopener noreferrer" class="project-link"
                                     aria-label="Ver repositorio de Floristería La Bajo en GitHub (abre en nueva pestaña)">
                                     Ver repositorio
+                                    <svg class="icon-arrow" viewBox="0 0 16 16" width="15" height="15"
+                                        fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                        <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" />
+                                    </svg>
+                                </a>
+                                <a href="https://github.com/pablotome8/FloristeriaLaBajo/actions/workflows/ci.yml" target="_blank"
+                                    rel="noopener noreferrer" class="project-link"
+                                    aria-label="Ver resultados de CI de Floristería La Bajo en GitHub Actions (abre en nueva pestaña)">
+                                    Ver resultados de CI
                                     <svg class="icon-arrow" viewBox="0 0 16 16" width="15" height="15"
                                         fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
                                         stroke-linejoin="round" aria-hidden="true" focusable="false">
