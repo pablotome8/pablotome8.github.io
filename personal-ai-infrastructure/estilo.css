@@ -1,0 +1,32 @@
+.infra-hero { min-height: auto; }
+.infra-hero h1 { font-size: clamp(2rem,5vw,3.8rem); max-width:none; overflow-wrap:anywhere; }
+.infra-hero img { width:100%; height:auto; border:1px solid var(--border-subtle); border-radius:var(--radius-md); }
+.infra-layout { display:grid; grid-template-columns:235px minmax(0,1fr); gap:clamp(2rem,6vw,5rem); padding-block:4rem; align-items:start; }
+.infra-index { position:sticky; top:6rem; max-height:calc(100vh - 7rem); overflow:auto; padding:1.1rem; border:1px solid var(--border-subtle); border-radius:var(--radius-md); background:var(--bg-surface); }
+.infra-index p { margin-bottom:.65rem; font:500 .78rem var(--font-mono); color:var(--accent-text); text-transform:uppercase; letter-spacing:.08em; }
+.infra-index a { display:block; font-size:.94rem; line-height:1.4; padding:.48rem 0; color:var(--text-soft); text-decoration:none; }
+.infra-index a:hover, .infra-index a:focus-visible { color:var(--accent-text); text-decoration:underline; }
+.infra-copy { min-width:0; color:var(--text-soft); line-height:1.72; overflow-wrap:anywhere; }
+.infra-copy section { padding-bottom:3rem; margin-bottom:3rem; border-bottom:1px solid var(--border-subtle); scroll-margin-top:6rem; }
+.infra-copy section:last-child { padding:0; margin:0; border:0; }
+.infra-copy h2 { margin:.6rem 0 1.25rem; }
+.infra-copy h3, .infra-copy h4 { margin:2rem 0 .6rem; font-size:var(--font-h3); line-height:1.25; }
+.infra-copy p, .infra-copy li { margin:.75rem 0; }
+.infra-copy ol, .infra-copy ul { padding-left:1.3em; }
+.infra-copy strong { color:var(--text-main); }
+.infra-copy a { color:var(--accent-text); text-underline-offset:.2em; }
+.infra-copy pre, .infra-copy blockquote { margin:1.25rem 0; border-radius:var(--radius-sm); border:1px solid var(--border-subtle); background:var(--bg-surface); padding:1rem 1.2rem; }
+.infra-copy pre { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.5; }
+.infra-copy pre code { color:var(--text-main); background:transparent; padding:0; }
+.infra-copy blockquote { border-left:3px solid var(--accent); }
+.infra-copy .table-wrap { overflow:auto; }
+.infra-copy table { min-width:34rem; border-collapse:collapse; font-size:.95rem; }
+.infra-copy th, .infra-copy td { padding:.8rem; vertical-align:top; text-align:left; border:1px solid var(--border-subtle); }
+.infra-copy th { background:var(--bg-surface); color:var(--text-main); }
+@media (max-width: 860px) {
+  .infra-layout { grid-template-columns:minmax(0,1fr); padding-block:2rem; }
+  .infra-index { position:static; max-height:none; }
+  .infra-index a { min-height:44px; padding-block:.7rem; }
+  .infra-hero img { max-width:32rem; justify-self:center; }
+  .infra-copy section { scroll-margin-top:7rem; }
+}
